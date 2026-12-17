@@ -185,12 +185,16 @@ Applications of hyperbolic geometry in biomedical and healthcare domains.
 
 If you find this repository and our paper useful, please cite our publication:
 
-*Sarang Patil, Zeyong Zhang, Yiran Huang, Tengfei Ma, Mengjia Xu. Hyperbolic Large Language Models. arXiv preprint arXiv:2509.05757 (2025). [arxiv](https://arxiv.org/abs/2509.05757)*
+*Sarang Patil, Zeyong Zhang, Yiran Huang, Tengfei Ma, Mengjia Xu. Hyperbolic Large Language Models. SIAM Review, 68(4): 885–913 (2026). [doi](https://doi.org/10.1137/25M1795248) [arxiv](https://arxiv.org/abs/2509.05757)*
 
 ```bibtex
-@article{patil2025hyperbolic,
+@article{patil2026hyperbolic,
   title={Hyperbolic Large Language Models},
   author={Patil, Sarang and Zhang, Zeyong and Huang, Yiran and Ma, Tengfei and Xu, Mengjia},
-  journal={arXiv preprint arXiv:2509.05757},
-  year={2025}
+  journal={SIAM Review},
+  volume={68},
+  number={4},
+  pages={885--913},
+  year={2026},
+  doi={10.1137/25M1795248}
 }
